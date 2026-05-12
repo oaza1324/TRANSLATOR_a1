@@ -1,7 +1,7 @@
 {
-    "filename": "source_text.txt",
+    "filename": "text.txt",
     "target_lang": "en",
-    "module": "module1",
+    "module": "module2",
     "output": "screen",
-    "max_sentences": 2
+    "max_sentences": 4
 }
