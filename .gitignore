@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+lang_list.txt
+*_*.txt
